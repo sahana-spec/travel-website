@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Trip</title>
+    <link rel="stylesheet" href="book.css">
+</head>
+<body>
+
+    <div class="booking-container">
+        <h1>Book Your Dream Trip ✈️</h1>
+
+        <form>
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="tel" placeholder="Phone Number" required>
+
+            <select required>
+                <option value="">Select Destination</option>
+                <option>Paris</option>
+                <option>Bali</option>
+                <option>Dubai</option>
+                <option>Maldives</option>
+                <option>Switzerland</option>
+            </select>
+
+            <label>Departure Date</label>
+            <input type="date" required>
+
+            <label>Return Date</label>
+            <input type="date" required>
+
+            <input type="number" placeholder="Number of Travelers" min="1" required>
+
+            <textarea placeholder="Special Requests"></textarea>
+
+            <button type="submit">Confirm Booking</button>
+        </form>
+
+        <a href="index.html" class="back-btn">⬅️ Back to Home</a>
+
+    </div>
+
+</body>
+</html>
